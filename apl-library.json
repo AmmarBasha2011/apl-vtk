@@ -1,0 +1,18 @@
+{
+  "name": "vtk",
+  "version": "1.0.0",
+  "title": "مكتبة vtk للغة APL",
+  "description": "معالجة وعرض البيانات ثلاثية الأبعاد. كلمات عربية للغة APL تلف حزمة vtk.",
+  "entry": "vtk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vtk"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vtk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vtk"
+}
