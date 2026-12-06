@@ -24,7 +24,7 @@ pip install vtk
 
 ## الكلمات اللي بتضيفها
 
-**3533 عنصراً عربياً** (الدوال: 726، الثوابت: 2807).
+**3532 عنصراً عربياً** (الدوال: 725، الثوابت: 2807).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -165,7 +165,6 @@ pip install vtk
 | `في_تي_كي_نومبي_ينتيرفاك_الجوريثمس_ونستروكتوريد_فروم_كومبوسيت_اريس` | `vtk.numpy_interface.algorithms.unstructured_from_composite_arrays` | دالة |
 | `في_تي_كي_نومبي_ينتيرفاك_الجوريثمس_وهير` | `vtk.numpy_interface.algorithms.where` | دالة |
 | `في_تي_كي_نومبي_ينتيرفاك_داتاسيت_ادابتير_VTK_اري` | `vtk.numpy_interface.dataset_adapter.VTKArray` | دالة |
-| `في_تي_كي_نومبي_ينتيرفاك_داتاسيت_ادابتير_VTK_اري_اند` | `vtk.numpy_interface.dataset_adapter.VTKArray.and` | دالة |
 | `في_تي_كي_نومبي_ينتيرفاك_داتاسيت_ادابتير_VTK_اري_ميتا_كلاس` | `vtk.numpy_interface.dataset_adapter.VTKArrayMetaClass` | دالة |
 | `في_تي_كي_نومبي_ينتيرفاك_داتاسيت_ادابتير_VTK_كومبوسيت_بيانات_اري` | `vtk.numpy_interface.dataset_adapter.VTKCompositeDataArray` | دالة |
 | `في_تي_كي_نومبي_ينتيرفاك_داتاسيت_ادابتير_VTK_كومبوسيت_بيانات_اري_استيب` | `vtk.numpy_interface.dataset_adapter.VTKCompositeDataArray.astype` | دالة |
